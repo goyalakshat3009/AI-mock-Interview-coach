@@ -1,0 +1,182 @@
+[
+  {
+    "topic": "python",
+    "difficulty": "easy",
+    "question": "What is the difference between a list and a tuple, and when would you use each?"
+  },
+  {
+    "topic": "python",
+    "difficulty": "medium",
+    "question": "How do generators work, and when are they better than building a list?"
+  },
+  {
+    "topic": "python",
+    "difficulty": "hard",
+    "question": "What is the GIL, and how does it affect your choice between threads, processes and asyncio?"
+  },
+  {
+    "topic": "java",
+    "difficulty": "easy",
+    "question": "What is the difference between an interface and an abstract class in Java?"
+  },
+  {
+    "topic": "java",
+    "difficulty": "medium",
+    "question": "How does a HashMap work internally, including collision handling?"
+  },
+  {
+    "topic": "java",
+    "difficulty": "hard",
+    "question": "How does garbage collection work in the JVM, and how would you investigate a memory leak?"
+  },
+  {
+    "topic": "javascript",
+    "difficulty": "easy",
+    "question": "What is the difference between var, let and const in JavaScript?"
+  },
+  {
+    "topic": "javascript",
+    "difficulty": "medium",
+    "question": "Explain the event loop and the order in which promises and timers run."
+  },
+  {
+    "topic": "javascript react frontend",
+    "difficulty": "medium",
+    "question": "What causes a React component to re-render, and how do you avoid unnecessary renders?"
+  },
+  {
+    "topic": "c++",
+    "difficulty": "medium",
+    "question": "What is RAII in C++, and how do smart pointers use it?"
+  },
+  {
+    "topic": "data structures arrays hashing",
+    "difficulty": "easy",
+    "question": "How would you find the first non-repeating character in a string, and what is the complexity?"
+  },
+  {
+    "topic": "data structures linked list",
+    "difficulty": "medium",
+    "question": "How would you detect a cycle in a linked list, and why does your method work?"
+  },
+  {
+    "topic": "algorithms graphs trees",
+    "difficulty": "hard",
+    "question": "How would you find the shortest path in a weighted graph, and what changes with negative weights?"
+  },
+  {
+    "topic": "algorithms dynamic programming",
+    "difficulty": "hard",
+    "question": "How do you recognise a dynamic programming problem? Walk through one example."
+  },
+  {
+    "topic": "oop design",
+    "difficulty": "easy",
+    "question": "Explain encapsulation, inheritance and polymorphism with an example from your own code."
+  },
+  {
+    "topic": "oop design patterns",
+    "difficulty": "medium",
+    "question": "What do the SOLID principles aim to prevent? Give an example of one being broken."
+  },
+  {
+    "topic": "sql database",
+    "difficulty": "easy",
+    "question": "What is the difference between WHERE and HAVING in SQL?"
+  },
+  {
+    "topic": "sql database indexing",
+    "difficulty": "medium",
+    "question": "How does an index speed up a query, and when can adding one hurt?"
+  },
+  {
+    "topic": "database transactions",
+    "difficulty": "hard",
+    "question": "Explain transaction isolation levels and the anomalies each one prevents."
+  },
+  {
+    "topic": "mongodb nosql",
+    "difficulty": "medium",
+    "question": "When would you choose a document database over a relational one?"
+  },
+  {
+    "topic": "api rest backend",
+    "difficulty": "easy",
+    "question": "What is the difference between PUT, POST and PATCH?"
+  },
+  {
+    "topic": "api rest backend security authentication",
+    "difficulty": "medium",
+    "question": "How would you secure a REST API, including authentication and authorisation?"
+  },
+  {
+    "topic": "system design scalability caching",
+    "difficulty": "hard",
+    "question": "Design a URL shortener. How would it handle heavy read traffic?"
+  },
+  {
+    "topic": "system design messaging queues microservices",
+    "difficulty": "hard",
+    "question": "How do you handle a message that is delivered twice between services?"
+  },
+  {
+    "topic": "operating system processes threads",
+    "difficulty": "easy",
+    "question": "What is the difference between a process and a thread?"
+  },
+  {
+    "topic": "operating system concurrency deadlock",
+    "difficulty": "medium",
+    "question": "What conditions cause a deadlock, and how can you prevent it?"
+  },
+  {
+    "topic": "networking http",
+    "difficulty": "medium",
+    "question": "What happens between typing a URL and seeing the page?"
+  },
+  {
+    "topic": "git version control",
+    "difficulty": "easy",
+    "question": "What is the difference between git merge and git rebase?"
+  },
+  {
+    "topic": "testing quality",
+    "difficulty": "medium",
+    "question": "How do you decide what to unit test and what to integration test?"
+  },
+  {
+    "topic": "docker devops deployment",
+    "difficulty": "medium",
+    "question": "What is the difference between a Docker image and a container?"
+  },
+  {
+    "topic": "cloud aws devops ci cd",
+    "difficulty": "medium",
+    "question": "Describe a CI/CD pipeline you would set up, and how you would roll back a bad release."
+  },
+  {
+    "topic": "machine learning",
+    "difficulty": "easy",
+    "question": "What is overfitting, and how would you detect and reduce it?"
+  },
+  {
+    "topic": "machine learning metrics classification",
+    "difficulty": "medium",
+    "question": "When is accuracy misleading, and which metrics would you use instead?"
+  },
+  {
+    "topic": "llm rag ai embeddings",
+    "difficulty": "medium",
+    "question": "How does retrieval augmented generation work, and where can it fail?"
+  },
+  {
+    "topic": "data analysis statistics pandas",
+    "difficulty": "medium",
+    "question": "How would you handle missing values and outliers in a dataset?"
+  },
+  {
+    "topic": "project behavioural teamwork",
+    "difficulty": "easy",
+    "question": "Tell me about a bug that took you a long time to fix. How did you find it?"
+  }
+]

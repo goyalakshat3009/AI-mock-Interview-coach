@@ -1,0 +1,20 @@
+ASHA SAMPLE (fictional candidate for demos)
+asha@example.com | github.com/example-asha
+
+EDUCATION
+B.Tech, Computer Science and Engineering, 2027
+
+SKILLS
+Python, SQL, Data Structures, OOP, REST API, Git
+
+PROJECTS
+Library Management API
+Built a REST API in Python with FastAPI and PostgreSQL for 200 users.
+Added an index on the search column and reduced query time by 40%.
+Wrote unit tests for the borrowing and return logic.
+
+Student Result Analyser
+Used Python and Pandas to clean 1500 records and report subject-wise trends.
+
+CERTIFICATIONS
+Database fundamentals course

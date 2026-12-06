@@ -1,0 +1,17 @@
+[
+  {"name": "SampleSoft (fictional)", "role": "Software Developer", "min_cgpa": 7.0,
+   "min_10th": 60, "min_12th": 60, "max_backlogs": 0,
+   "branches": ["CSE", "IT", "ECE"], "years": [2027],
+   "required_skills": ["Java|Python|C++", "Data Structures", "OOP", "SQL"],
+   "preferred_skills": ["Git", "REST API", "Spring Boot"], "other_conditions": ""},
+  {"name": "DemoData Labs (fictional)", "role": "Data Analyst", "min_cgpa": 6.5,
+   "min_10th": null, "min_12th": null, "max_backlogs": 1,
+   "branches": [], "years": [2027],
+   "required_skills": ["Python", "SQL", "Statistics", "Excel"],
+   "preferred_skills": ["Pandas", "Power BI|Tableau", "Machine Learning"], "other_conditions": ""},
+  {"name": "ExampleCloud (fictional)", "role": "Backend Engineer", "min_cgpa": 7.5,
+   "min_10th": 70, "min_12th": 70, "max_backlogs": 0,
+   "branches": ["CSE", "IT"], "years": [2027],
+   "required_skills": ["Python|Java|Go", "REST API", "SQL", "Data Structures", "Git"],
+   "preferred_skills": ["Docker", "AWS|Azure|GCP", "Linux", "System Design"], "other_conditions": ""}
+]

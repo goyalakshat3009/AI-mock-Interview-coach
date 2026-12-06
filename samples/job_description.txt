@@ -1,0 +1,5 @@
+Junior Backend Developer (fictional job for demos)
+We need a graduate who can build and maintain REST APIs in Python.
+Required: Python, SQL, data structures, REST API design, Git.
+Good to have: Docker, AWS, system design, unit testing.
+You will design database tables, improve slow queries and secure endpoints.
